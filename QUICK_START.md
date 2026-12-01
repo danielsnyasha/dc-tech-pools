@@ -4,7 +4,7 @@
 
 ### Step 1: Go to Clerk Dashboard
 1. Visit https://dashboard.clerk.com
-2. Sign in and select your DC Tech Pools application
+2. Sign in and select your Denny Tech Blue Horizon Pools application
 
 ### Step 2: Make Yourself an Admin
 1. Click "Users" in the left sidebar

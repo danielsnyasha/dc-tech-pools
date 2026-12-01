@@ -3,6 +3,7 @@
 import { useEffect, useState, useMemo } from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Calendar, Users, Star, Clock, AlertCircle, Inbox } from "lucide-react";
+import WaterLoader from "@/components/WaterLoader";
 import {
   LineChart,
   Line,
@@ -122,11 +123,7 @@ export default function AdminDashboard() {
   const hasMoney = financials.some((f: any) => f.revenue || f.profit);
 
   if (loading) {
-    return (
-      <div className="flex items-center justify-center min-h-[60vh]">
-        <div className="h-10 w-10 rounded-full border-2 border-slate-200 dark:border-slate-700 border-t-sky-500 animate-spin" />
-      </div>
-    );
+    return <WaterLoader fullscreen size="lg" label="Loading dashboard" />;
   }
 
   return (

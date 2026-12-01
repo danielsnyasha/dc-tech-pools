@@ -16,11 +16,11 @@ const siteUrl = "https://www.dctechpools.co.za";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "DC Tech Pools | Swimming Pool Services South Africa",
-    template: "%s | DC Tech Pools",
+    default: "Denny Tech Blue Horizon Pools | Swimming Pool Services South Africa",
+    template: "%s | Denny Tech Blue Horizon Pools",
   },
   description:
-    "DC Tech Pools — South Africa's premier swimming pool specialists. Expert pool construction, renovations, maintenance & repairs in Johannesburg, Pretoria, Cape Town & beyond. 15+ years experience. Get a free quote today.",
+    "Denny Tech Blue Horizon Pools — South Africa's premier swimming pool specialists. Expert pool construction, renovations, maintenance & repairs in Johannesburg, Pretoria, Cape Town & beyond. 15+ years experience. Get a free quote today.",
   keywords: [
     "swimming pool South Africa",
     "swimming pool company",
@@ -36,11 +36,13 @@ export const metadata: Metadata = {
     "pool installation",
     "eco-friendly pool",
     "pool services",
-    "DC Tech Pools",
+    "Denny Tech Blue Horizon Pools",
+    "Denny Tech Pools",
+    "Blue Horizon Pools",
   ],
-  authors: [{ name: "DC Tech Pools", url: siteUrl }],
-  creator: "DC Tech Pools",
-  publisher: "DC Tech Pools",
+  authors: [{ name: "Denny Tech Blue Horizon Pools", url: siteUrl }],
+  creator: "Denny Tech Blue Horizon Pools",
+  publisher: "Denny Tech Blue Horizon Pools",
   robots: {
     index: true,
     follow: true,
@@ -59,25 +61,25 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_ZA",
     url: siteUrl,
-    siteName: "DC Tech Pools",
-    title: "DC Tech Pools | Swimming Pool Services South Africa",
+    siteName: "Denny Tech Blue Horizon Pools",
+    title: "Denny Tech Blue Horizon Pools | Swimming Pool Services South Africa",
     description:
       "South Africa's premier pool specialists — construction, renovation, maintenance & eco-friendly solutions. 500+ happy clients, 15+ years experience.",
     images: [
       {
-        url: "/images/pool/beautiful-luxury-outdoor-swimming-pool-hotel-resort.jpg",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "DC Tech Pools — Premium Swimming Pool Services South Africa",
+        alt: "Denny Tech Blue Horizon Pools — Premium Swimming Pool Services South Africa",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "DC Tech Pools | Swimming Pool Services South Africa",
+    title: "Denny Tech Blue Horizon Pools | Swimming Pool Services South Africa",
     description:
       "South Africa's premier pool specialists — construction, renovation, maintenance & eco-friendly solutions.",
-    images: ["/images/pool/beautiful-luxury-outdoor-swimming-pool-hotel-resort.jpg"],
+    images: ["/images/og-image.jpg"],
   },
 };
 
@@ -94,15 +96,23 @@ export default function RootLayout({
             Runs before first paint so the page never flashes the wrong theme.
             Dark is the default: only an explicit "light" choice opts out, and a
             blocked localStorage (private mode) still lands on dark.
+
+            Also marks a repeat visit in this session, so the intro splash
+            (components/splash) is hidden by CSS before it can flash.
           */}
           <script
             dangerouslySetInnerHTML={{
               __html:
-                "(function(){try{var t=localStorage.getItem('theme');" +
-                "document.documentElement.classList.toggle('dark',t!=='light');}" +
-                "catch(e){document.documentElement.classList.add('dark');}})();",
+                "(function(){var d=document.documentElement;" +
+                "try{var t=localStorage.getItem('theme');d.classList.toggle('dark',t!=='light');}" +
+                "catch(e){d.classList.add('dark');}" +
+                "try{if(sessionStorage.getItem('dtbh-splash'))d.setAttribute('data-splash','skip');}catch(e){}})();",
             }}
           />
+          {/* Without JavaScript the splash could never lift, so never show it. */}
+          <noscript>
+            <style>{".splash{display:none!important}"}</style>
+          </noscript>
         </head>
         <body className={`${nunito.variable} antialiased`}>
           <ThemeProvider>

@@ -155,7 +155,7 @@ export default function Gallery() {
           <div className="mt-4">
             <p className="text-slate-500 dark:text-slate-400 text-sm mb-3">Want to see your dream pool come to life?</p>
             <a href="#contact">
-              <button className="px-6 py-2.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold text-sm hover:opacity-90 transition-all duration-200">
+              <button data-ripple className="px-6 py-2.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold text-sm hover:opacity-90 transition-all duration-200">
                 Start Your Pool Project Today
               </button>
             </a>

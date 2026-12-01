@@ -1,6 +1,6 @@
-# DC Tech Pools - Premium Swimming Pool Services Website
+# Denny Tech Blue Horizon Pools - Premium Swimming Pool Services Website
 
-A modern, fully-featured Next.js application for DC Tech Pools, South Africa's premier swimming pool specialists. Built with cutting-edge technologies and stunning animations.
+A modern, fully-featured Next.js application for Denny Tech Blue Horizon Pools, South Africa's premier swimming pool specialists. Built with cutting-edge technologies and stunning animations.
 
 ## Features
 
@@ -208,14 +208,14 @@ npm run start
 
 ## Contact
 
-**DC Tech Pools**
+**Denny Tech Blue Horizon Pools**
 - Email: dennytech84@gmail.com
 - Phone: +27 12 345 6789
 - Location: Serving all of South Africa
 
 ## License
 
-© 2025 DC Tech Pools. All rights reserved.
+© 2025 Denny Tech Blue Horizon Pools. All rights reserved.
 
 ---
 

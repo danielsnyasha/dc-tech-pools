@@ -26,7 +26,7 @@ const colorMap = {
 
 export default function Services() {
   return (
-    <section id="services" className="seam-top grain py-28 bg-white dark:bg-slate-950">
+    <section id="services" className="grain py-28 bg-white dark:bg-slate-950">
       <div className="container mx-auto px-6 lg:px-8">
 
         {/* Header */}
@@ -114,7 +114,7 @@ export default function Services() {
                 Our expert team will assess your pool and recommend the best solutions for your needs and budget.
               </p>
               <a href="#contact">
-                <button className="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-blue-950 font-semibold rounded-full hover:bg-blue-50 transition-all duration-200 shadow-xl">
+                <button data-ripple className="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-blue-950 font-semibold rounded-full hover:bg-blue-50 transition-all duration-200 shadow-xl">
                   Schedule Free Consultation
                   <ArrowRight className="w-4 h-4" />
                 </button>

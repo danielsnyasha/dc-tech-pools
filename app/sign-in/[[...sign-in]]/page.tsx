@@ -15,7 +15,7 @@ export default function SignInPage() {
           <Link href="/" className="inline-block mb-6">
             <Image
               src="/images/pool/logo.png"
-              alt="DC Tech Pools"
+              alt="Denny Tech Blue Horizon Pools"
               width={300}
               height={100}
               className="block dark:hidden h-12 w-auto mx-auto object-contain"
@@ -23,7 +23,7 @@ export default function SignInPage() {
             />
             <Image
               src="/images/pool/logo-light.png"
-              alt="DC Tech Pools"
+              alt="Denny Tech Blue Horizon Pools"
               width={300}
               height={100}
               className="hidden dark:block h-12 w-auto mx-auto object-contain"

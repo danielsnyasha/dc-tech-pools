@@ -9,17 +9,20 @@ import Booking from "@/components/Booking";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import UnauthorizedError from "@/components/UnauthorizedError";
+import Splash from "@/components/splash/Splash";
+import ScrollProgress from "@/components/ScrollProgress";
+import RippleLayer from "@/components/RippleLayer";
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "GeneralContractor",
   "@id": "https://www.dctechpools.co.za",
-  name: "DC Tech Pools",
+  name: "Denny Tech Blue Horizon Pools",
   url: "https://www.dctechpools.co.za",
   logo: "https://www.dctechpools.co.za/images/pool/logo.png",
-  image: "https://www.dctechpools.co.za/images/pool/beautiful-luxury-outdoor-swimming-pool-hotel-resort.jpg",
+  image: "https://www.dctechpools.co.za/images/og-image.jpg",
   description:
-    "DC Tech Pools is South Africa's premier swimming pool specialist offering pool construction, renovation, maintenance, repairs, and eco-friendly solutions since 2008.",
+    "Denny Tech Blue Horizon Pools is South Africa's premier swimming pool specialist offering pool construction, renovation, maintenance, repairs, and eco-friendly solutions since 2008.",
   foundingDate: "2008",
   telephone: ["+27752694119", "+27649806086"],
   email: "dennytech84@gmail.com",
@@ -67,6 +70,9 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <Splash />
+      <ScrollProgress />
+      <RippleLayer />
       <main className="min-h-screen">
         <Suspense fallback={null}>
           <UnauthorizedError />

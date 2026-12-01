@@ -43,7 +43,7 @@ export default function Footer() {
             <Link href="/" className="inline-block mb-5">
               <Image
                 src="/images/pool/logo-light.png"
-                alt="Denny Tech Blue Horizon"
+                alt="Denny Tech Blue Horizon Pools"
                 width={300}
                 height={100}
                 className="h-11 w-auto object-contain"
@@ -154,7 +154,7 @@ export default function Footer() {
       <div className="border-t border-white/5">
         <div className="container mx-auto px-6 lg:px-8 py-5 flex flex-col md:flex-row items-center justify-between gap-3">
           <p className="text-slate-600 text-sm">
-            &copy; {year} DC Tech Pools. All rights reserved.
+            &copy; {year} Denny Tech Blue Horizon Pools. All rights reserved.
           </p>
           <div className="flex gap-5 text-xs text-slate-600">
             <a href="#" className="hover:text-slate-400 transition-colors">Privacy Policy</a>

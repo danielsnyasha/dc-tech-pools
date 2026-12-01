@@ -1,4 +1,4 @@
-# 🏊 DC Tech Pools - Complete Setup Guide
+# 🏊 Denny Tech Blue Horizon Pools - Complete Setup Guide
 
 Welcome! Follow these steps to get your stunning pool services website up and running.
 

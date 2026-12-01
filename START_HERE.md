@@ -1,4 +1,4 @@
-# 🎉 DC TECH POOLS - YOUR WEBSITE IS LIVE!
+# 🎉 DENNY TECH BLUE HORIZON POOLS - YOUR WEBSITE IS LIVE!
 
 ## ✅ **EVERYTHING IS SET UP AND WORKING!**
 
@@ -208,7 +208,7 @@ Everything is fully responsive! ✅
 ```bash
 git init
 git add .
-git commit -m "Initial commit - DC Tech Pools website"
+git commit -m "Initial commit - Denny Tech Blue Horizon Pools website"
 git branch -M main
 git remote add origin your-repo-url
 git push -u origin main
@@ -304,7 +304,7 @@ Update these to your real details:
 
 ## 🎊 **CONGRATULATIONS!**
 
-Your DC Tech Pools website is:
+Your Denny Tech Blue Horizon Pools website is:
 - 🎨 **Beautiful** - Stunning design with gradients
 - ⚡ **Fast** - Optimized performance
 - 📱 **Responsive** - Perfect on all devices

@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { Shield, LogOut, Clock, CheckCircle, XCircle } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import WaterLoader from "@/components/WaterLoader";
 
 function UnauthorizedContent() {
   const { signOut } = useClerk();
@@ -135,7 +136,7 @@ export default function UnauthorizedPage() {
     <Suspense
       fallback={
         <div className="min-h-screen flex items-center justify-center">
-          <div className="w-8 h-8 border-4 border-blue-600 border-t-transparent rounded-full animate-spin" />
+          <WaterLoader size="lg" label="Checking access" />
         </div>
       }
     >

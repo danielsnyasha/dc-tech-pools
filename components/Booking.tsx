@@ -228,7 +228,7 @@ export default function Booking() {
                   <Textarea id="message" name="message" value={formData.message} onChange={handleChange} placeholder="Tell us more about your project..." rows={3} className="rounded-xl border-slate-200 dark:border-slate-700" />
                 </div>
 
-                <button
+                <button data-ripple
                   type="submit"
                   disabled={isSubmitting}
                   className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-60 text-white font-semibold text-[15px] transition-all duration-200 shadow-md shadow-blue-600/25"
@@ -279,7 +279,7 @@ export default function Booking() {
 
             {/* Why Choose Us */}
             <div className="bg-white dark:bg-slate-950 border border-slate-100 dark:border-slate-800 rounded-3xl p-7 shadow-sm">
-              <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-5">Why Choose DC Tech Pools?</h3>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-5">Why Choose Denny Tech Blue Horizon Pools?</h3>
               <ul className="space-y-3">
                 {whyUs.map((item, i) => (
                   <motion.li

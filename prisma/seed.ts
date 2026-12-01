@@ -10,14 +10,14 @@ async function main() {
     {
       customerName: "Sarah Johnson",
       rating: 5,
-      comment: "DC Tech Pools transformed our backyard into a paradise! The team was professional, punctual, and delivered beyond our expectations. Our infinity pool is absolutely stunning!",
+      comment: "Denny Tech Blue Horizon Pools transformed our backyard into a paradise! The team was professional, punctual, and delivered beyond our expectations. Our infinity pool is absolutely stunning!",
       serviceType: "New Pool Construction",
       isApproved: true,
     },
     {
       customerName: "Michael Van Der Merwe",
       rating: 5,
-      comment: "We had an old, dated pool that needed serious work. DC Tech Pools completely renovated it with modern tiles, new equipment, and eco-friendly features. It looks brand new!",
+      comment: "We had an old, dated pool that needed serious work. Denny Tech Blue Horizon Pools completely renovated it with modern tiles, new equipment, and eco-friendly features. It looks brand new!",
       serviceType: "Pool Renovation",
       isApproved: true,
     },
@@ -38,7 +38,7 @@ async function main() {
     {
       customerName: "Lisa Patel",
       rating: 5,
-      comment: "Love our new solar heating system! DC Tech Pools helped us go green and we're saving so much on electricity. The installation was seamless and the team explained everything clearly.",
+      comment: "Love our new solar heating system! Denny Tech Blue Horizon Pools helped us go green and we're saving so much on electricity. The installation was seamless and the team explained everything clearly.",
       serviceType: "Eco-Friendly Solutions",
       isApproved: true,
     },

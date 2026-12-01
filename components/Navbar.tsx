@@ -14,6 +14,7 @@ import {
 } from "@clerk/nextjs";
 import { Button } from "@/components/ui/button";
 import ThemeToggle from "./ThemeToggle";
+import { useSplashDone } from "@/lib/splash";
 
 const navLinks = [
   { name: "Services", href: "#services" },
@@ -27,6 +28,7 @@ export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { isSignedIn } = useAuth();
+  const ready = useSplashDone();
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
@@ -38,7 +40,7 @@ export default function Navbar() {
     <>
       <motion.nav
         initial={{ y: -80, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
+        animate={ready ? { y: 0, opacity: 1 } : undefined}
         transition={{ duration: 0.5, ease: "easeOut" }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled
@@ -55,7 +57,7 @@ export default function Navbar() {
             <Link href="/" className="flex items-center flex-shrink-0">
               <Image
                 src="/images/pool/logo-light.png"
-                alt="Denny Tech Blue Horizon"
+                alt="Denny Tech Blue Horizon Pools"
                 width={300}
                 height={100}
                 className={`h-12 w-auto object-contain ${
@@ -65,7 +67,7 @@ export default function Navbar() {
               />
               <Image
                 src="/images/pool/logo.png"
-                alt="Denny Tech Blue Horizon"
+                alt="Denny Tech Blue Horizon Pools"
                 width={300}
                 height={100}
                 className={`h-12 w-auto object-contain ${
@@ -151,7 +153,7 @@ export default function Navbar() {
                 </SignInButton>
               </SignedOut>
               <a href="#contact">
-                <button
+                <button data-ripple
                   className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-200 ${
                     isScrolled
                       ? "bg-blue-600 hover:bg-blue-700 text-white shadow-md shadow-blue-600/25"
@@ -212,7 +214,7 @@ export default function Navbar() {
                     +27 75 269 4119
                   </a>
                   <a href="#contact" onClick={() => setIsMobileMenuOpen(false)}>
-                    <button className="w-full py-3 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition-colors">
+                    <button data-ripple className="w-full py-3 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition-colors">
                       Get a Free Quote
                     </button>
                   </a>

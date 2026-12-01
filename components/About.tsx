@@ -52,7 +52,7 @@ export default function About() {
             </span>
           </h2>
           <p className="text-lg text-slate-500 dark:text-slate-400 max-w-2xl mx-auto">
-            Since 2008, DC Tech Pools has been transforming backyards across Southern Africa
+            Since 2008, Denny Tech Blue Horizon Pools has been transforming backyards across Southern Africa
             into stunning aquatic paradises with uncompromising quality.
           </p>
         </motion.div>
@@ -68,7 +68,7 @@ export default function About() {
             <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-5">Our Story</h3>
             <div className="space-y-4 text-slate-600 dark:text-slate-400 leading-relaxed">
               <p>
-                Founded in 2008, DC Tech Pools started with a simple vision: to make luxury swimming
+                Founded in 2008, Denny Tech Blue Horizon Pools started with a simple vision: to make luxury swimming
                 pools accessible to every South African home while maintaining uncompromising
                 quality standards.
               </p>
@@ -78,13 +78,13 @@ export default function About() {
                 residential pools to large commercial installations.
               </p>
               <p>
-                Today, DC Tech Pools proudly serves communities across South Africa and throughout
+                Today, Denny Tech Blue Horizon Pools proudly serves communities across South Africa and throughout
                 the African continent, including Botswana, Namibia, Zimbabwe and Mozambique.
               </p>
             </div>
             <div className="mt-8">
               <a href="#contact">
-                <button className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition-all duration-200 shadow-md shadow-blue-600/25">
+                <button data-ripple className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition-all duration-200 shadow-md shadow-blue-600/25">
                   Partner With Us
                   <ArrowRight className="w-4 h-4" />
                 </button>
@@ -103,7 +103,7 @@ export default function About() {
             <div className="relative h-[480px] rounded-3xl overflow-hidden shadow-xl border border-slate-100 dark:border-slate-800">
               <Image
                 src="/images/pool/case3-2.jpg"
-                alt="DC Tech Pools - trusted pool specialists"
+                alt="Denny Tech Blue Horizon Pools - trusted pool specialists"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"

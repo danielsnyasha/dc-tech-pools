@@ -4,13 +4,13 @@ import { motion } from "framer-motion";
 import { Star, Quote } from "lucide-react";
 
 const testimonials = [
-  { name: "Sarah Johnson", location: "Sandton, Johannesburg", rating: 5, service: "New Pool Construction", comment: "DC Tech Pools transformed our backyard into a paradise! The team was professional, punctual, and delivered beyond our expectations. Our infinity pool is absolutely stunning!", date: "2 months ago" },
-  { name: "Michael Van Der Merwe", location: "Cape Town", rating: 5, service: "Pool Renovation", comment: "We had an old, dated pool that needed serious work. DC Tech Pools completely renovated it with modern tiles, new equipment, and eco-friendly features. It looks brand new!", date: "1 month ago" },
+  { name: "Sarah Johnson", location: "Sandton, Johannesburg", rating: 5, service: "New Pool Construction", comment: "Denny Tech Blue Horizon Pools transformed our backyard into a paradise! The team was professional, punctual, and delivered beyond our expectations. Our infinity pool is absolutely stunning!", date: "2 months ago" },
+  { name: "Michael Van Der Merwe", location: "Cape Town", rating: 5, service: "Pool Renovation", comment: "We had an old, dated pool that needed serious work. Denny Tech Blue Horizon Pools completely renovated it with modern tiles, new equipment, and eco-friendly features. It looks brand new!", date: "1 month ago" },
   { name: "Thandi Ndlovu", location: "Durban", rating: 5, service: "Weekly Maintenance", comment: "Excellent maintenance service! They keep our pool crystal clear year-round. Very reliable and always on time. Highly recommend their maintenance packages.", date: "3 weeks ago" },
   { name: "David Robertson", location: "Pretoria", rating: 4, service: "Equipment Repair", comment: "Quick response when our pool pump failed. They diagnosed the issue and replaced the pump with a more efficient model. The service was good, though it took slightly longer than expected.", date: "1 week ago" },
-  { name: "Lisa Patel", location: "Johannesburg", rating: 5, service: "Eco-Friendly Solutions", comment: "Love our new solar heating system! DC Tech Pools helped us go green and we're saving so much on electricity. The installation was seamless and the team explained everything clearly.", date: "2 weeks ago" },
+  { name: "Lisa Patel", location: "Johannesburg", rating: 5, service: "Eco-Friendly Solutions", comment: "Love our new solar heating system! Denny Tech Blue Horizon Pools helped us go green and we're saving so much on electricity. The installation was seamless and the team explained everything clearly.", date: "2 weeks ago" },
   { name: "Johan Botha", location: "Stellenbosch", rating: 5, service: "Fibreglass Repairs", comment: "Professional fibreglass repair service. They fixed cracks and resurfaced our pool beautifully. The color matching was perfect and it looks as good as new!", date: "1 month ago" },
-  { name: "Amara Okafor", location: "Gaborone, Botswana", rating: 5, service: "New Pool Construction", comment: "We were thrilled to find DC Tech Pools available in Botswana. They built us a beautiful pool and the team was incredibly professional throughout the entire process.", date: "3 months ago" },
+  { name: "Amara Okafor", location: "Gaborone, Botswana", rating: 5, service: "New Pool Construction", comment: "We were thrilled to find Denny Tech Blue Horizon Pools available in Botswana. They built us a beautiful pool and the team was incredibly professional throughout the entire process.", date: "3 months ago" },
   { name: "Pieter Kruger", location: "Windhoek, Namibia", rating: 4, service: "Pool Renovation", comment: "Good renovation work on our resort pool. The quality is solid and they completed the project on schedule. Communication could have been better but overall satisfied with the results.", date: "2 months ago" },
 ];
 
@@ -161,7 +161,7 @@ export default function Testimonials() {
         >
           <p className="text-slate-400 mb-5">Join hundreds of satisfied customers across South Africa</p>
           <a href="#contact">
-            <button className="px-8 py-3.5 bg-white text-blue-950 font-semibold rounded-full hover:bg-blue-50 transition-all duration-200 shadow-xl shadow-white/10 text-[15px]">
+            <button data-ripple className="px-8 py-3.5 bg-white text-blue-950 font-semibold rounded-full hover:bg-blue-50 transition-all duration-200 shadow-xl shadow-white/10 text-[15px]">
               Get Your Free Quote Today
             </button>
           </a>

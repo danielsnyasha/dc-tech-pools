@@ -73,7 +73,7 @@ export default function AdminNavClient({ children, pendingRequestsCount }: Admin
             >
               <Image
                 src="/images/pool/logo-light.png"
-                alt="DC Tech Pools"
+                alt="Denny Tech Blue Horizon Pools"
                 width={300}
                 height={100}
                 className="hidden dark:block h-8 sm:h-10 w-auto object-contain"
@@ -81,7 +81,7 @@ export default function AdminNavClient({ children, pendingRequestsCount }: Admin
               />
               <Image
                 src="/images/pool/logo.png"
-                alt="DC Tech Pools"
+                alt="Denny Tech Blue Horizon Pools"
                 width={300}
                 height={100}
                 className="block dark:hidden h-8 sm:h-10 w-auto object-contain"

@@ -1,4 +1,4 @@
-# 🌟 DC Tech Pools - Complete Feature List
+# 🌟 Denny Tech Blue Horizon Pools - Complete Feature List
 
 ## 🎨 Design & Aesthetics
 

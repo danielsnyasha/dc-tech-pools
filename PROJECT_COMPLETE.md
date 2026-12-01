@@ -1,4 +1,4 @@
-# 🎉 DC Tech Pools - Project Complete!
+# 🎉 Denny Tech Blue Horizon Pools - Project Complete!
 
 ## ✅ Project Status: FULLY COMPLETE & READY TO USE!
 

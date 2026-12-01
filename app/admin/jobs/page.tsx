@@ -5,6 +5,7 @@ import { motion } from 'framer-motion'
 import JobEditModal from '@/components/JobEditModal'
 import JobCreateModal from '@/components/JobCreateModal'
 import JobImagesModal from '@/components/JobImagesModal'
+import WaterLoader from '@/components/WaterLoader'
 import {
   Briefcase,
   DollarSign,
@@ -616,8 +617,8 @@ export default function JobsPage() {
           </div>
 
           {loading ? (
-            <div className="text-center py-12">
-              <p className="text-muted-foreground">Loading jobs...</p>
+            <div className="flex justify-center py-12">
+              <WaterLoader label="Loading jobs" />
             </div>
           ) : filteredJobs.length === 0 ? (
             <div className="text-center py-12">

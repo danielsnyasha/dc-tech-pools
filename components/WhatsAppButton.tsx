@@ -66,7 +66,7 @@ export default function WhatsAppButton() {
                 <WhatsAppGlyph className="h-5 w-5 text-white" />
               </span>
               <div className="min-w-0 flex-1">
-                <p className="text-sm font-semibold leading-tight">DC Tech Pools</p>
+                <p className="text-sm font-semibold leading-tight">Denny Tech Blue Horizon Pools</p>
                 <p className="mt-0.5 text-[11px] text-white/70">
                   Typically replies within an hour
                 </p>
@@ -99,7 +99,7 @@ export default function WhatsAppButton() {
               ))}
 
               <a
-                href={waLink("Hi DC Tech Pools, I'd like to enquire about your services.")}
+                href={waLink("Hi Denny Tech Blue Horizon Pools, I'd like to enquire about your services.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setOpen(false)}
